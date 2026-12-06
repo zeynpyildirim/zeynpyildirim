@@ -1,16 +1,21 @@
-## Hi there 👋
+# Merhaba, ben Zeynep! 👋
 
-<!--
-**zeynpyildirim/zeynpyildirim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Yönetim Bilişim Sistemleri 3. sınıf öğrencisiyim.
 
-Here are some ideas to get you started:
+Teknoloji, işletme ve dijital dönüşümün kesişiminde kendimi geliştirmeye çalışıyorum. Öğrenirken edindiğim bilgileri küçük projelere dönüştürmeyi ve çalışmalarımı burada paylaşmayı hedefliyorum.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💡 İlgi Alanlarım
+
+- Yapay zekâ ve dijital teknolojiler
+- Veri analizi ve raporlama
+- Dijital dönüşüm
+- İşletme ve teknoloji
+- Proje geliştirme ve inovasyon
+
+## 📂 Projelerim
+
+Burada üzerinde çalıştığım projeleri ve öğrendiklerimi paylaşacağım.
+
+## 🎯 Hedefim
+
+Yönetim Bilişim Sistemleri alanındaki bilgilerimi teknoloji ve iş dünyasıyla birleştirerek kendimi geliştirmek, öğrendiklerimi uygulamalı projelerle desteklemek.
